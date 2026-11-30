@@ -1,0 +1,7 @@
+services:
+  wavis:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_APP_NAME=Wavis
